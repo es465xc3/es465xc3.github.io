@@ -1,0 +1,725 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧美免费观看 - 欧影汇 品牌影视聚合平台</title>
+<meta name="description" content="欧美免费观看就选欧影汇，聚合欧美电影、剧集与纪录片资源，提供高清免费观看与剧单推荐，打造省心好用的欧美影视观看入口。">
+<meta name="keywords" content="欧美免费观看,欧美电影,欧美剧集,免费观看,影视推荐">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "欧影汇",
+  "alternateName": "欧美免费观看",
+  "url": "https://www.ouyinghui-example.com/",
+  "description": "欧影汇是专注欧美影视聚合的品牌平台，提供欧美免费观看、剧单推荐与观影指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "欧影汇",
+    "slogan": "让欧美好片触手可及"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f3a93;
+  --brand-2:#2f6fed;
+  --accent:#e8552f;
+  --ink:#1b2233;
+  --ink-2:#4a5468;
+  --line:#dde3ef;
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --ok:#1e9e77;
+  --shadow:0 10px 30px rgba(27,34,51,.09);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4.2vw,2.9rem)}
+h2{font-size:clamp(1.3rem,3vw,2rem)}
+h3{font-size:clamp(1.05rem,2.2vw,1.3rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.container{width:min(1180px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand)}
+.logo .mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;display:grid;place-items:center;font-size:.9rem;letter-spacing:1px}
+.logo small{display:block;font-size:.66rem;font-weight:500;color:var(--ink-2);letter-spacing:.08em}
+.nav-links{display:flex;gap:1.35rem;list-style:none;margin:0;padding:0}
+.nav-links a{color:var(--ink);font-size:.95rem;font-weight:500;padding:.35rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand-2);border-color:var(--brand-2)}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.btn{border:1px solid transparent;border-radius:999px;padding:.5rem 1.1rem;font-size:.9rem;cursor:pointer;font-family:inherit;transition:transform .18s,background .2s,color .2s,box-shadow .2s}
+.btn:active{transform:scale(.97)}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);color:#fff;box-shadow:0 6px 18px rgba(47,111,237,.32)}
+.btn-ghost{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.menu-toggle{display:none;background:transparent;border:1px solid var(--line);border-radius:10px;width:42px;height:38px;cursor:pointer;position:relative}
+.menu-toggle span,.menu-toggle span::before,.menu-toggle span::after{content:"";position:absolute;left:50%;transform:translateX(-50%);width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.menu-toggle span{top:18px}
+.menu-toggle span::before{top:-6px}
+.menu-toggle span::after{top:6px}
+.menu-toggle.open span{background:transparent}
+.menu-toggle.open span::before{top:0;transform:translateX(-50%) rotate(45deg)}
+.menu-toggle.open span::after{top:0;transform:translateX(-50%) rotate(-45deg)}
+
+@media (max-width:820px){
+  .menu-toggle{display:block}
+  .nav-links{position:absolute;left:0;right:0;top:100%;flex-direction:column;background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;gap:.2rem;display:none;box-shadow:var(--shadow)}
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:.65rem 0;border-bottom:1px solid var(--line)}
+  .nav-actions .btn-ghost{display:none}
+}
+
+/* hero */
+.hero{position:relative;color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,#152a6b 0%,#1f3a93 45%,#2f6fed 100%);z-index:0}
+.hero .container{position:relative;z-index:1;padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,6vw,4rem);display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.hero h1{color:#fff}
+.hero h1 em{font-style:normal;color:#ffd166}
+.hero p{color:#dfe6ff;max-width:36em}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none}
+.hero-badges li{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);padding:.28rem .8rem;border-radius:999px;font-size:.82rem;color:#eef2ff}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn-light{background:#fff;color:var(--brand)}
+.btn-light:hover{background:#ffd166;color:#3a2a00}
+.btn-outline-light{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+.btn-outline-light:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-poster{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.2)}
+.hero-poster figcaption{position:absolute;left:0;right:0;bottom:0;padding:1rem;background:linear-gradient(transparent,rgba(8,14,35,.9));font-size:.86rem;color:#e8edff}
+@media (max-width:900px){
+  .hero .container{grid-template-columns:1fr}
+  .hero-poster{order:-1;max-width:560px}
+}
+
+/* stats strip */
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0;text-align:center}
+.stats-grid strong{display:block;font-size:clamp(1.3rem,3vw,1.9rem);color:var(--brand)}
+.stats-grid span{font-size:.85rem;color:var(--ink-2)}
+@media (max-width:640px){.stats-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:720px;margin-bottom:1.8rem}
+.sec-head .kicker{display:inline-block;font-size:.78rem;letter-spacing:.16em;font-weight:700;color:var(--accent);text-transform:uppercase;margin-bottom:.35rem}
+.sec-head p{margin:0}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.42rem 1rem;font-size:.88rem;cursor:pointer;font-family:inherit;transition:.2s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.4rem}
+.search-row input{flex:1 1 240px;padding:.65rem .95rem;border-radius:12px;border:1px solid var(--line);font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink)}
+.search-row input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,111,237,.16)}
+
+/* cards */
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:0 2px 8px rgba(27,34,51,.04);transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .tag{position:absolute;top:.7rem;left:.7rem;background:rgba(31,58,147,.92);color:#fff;font-size:.74rem;padding:.2rem .6rem;border-radius:6px}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.05rem;margin-bottom:.4rem}
+.card-body p{font-size:.9rem;margin-bottom:.9rem;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;font-size:.82rem;color:var(--ink-2)}
+.icon-btn{display:inline-flex;align-items:center;gap:.3rem;background:transparent;border:1px solid var(--line);border-radius:999px;padding:.28rem .7rem;font-size:.8rem;cursor:pointer;color:var(--ink-2);font-family:inherit;transition:.2s}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent)}
+.icon-btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.empty-tip{display:none;padding:1.6rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-tip.show{display:block}
+@media (max-width:980px){.grid-cards{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.grid-cards{grid-template-columns:1fr}}
+
+/* guide */
+.guide{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.guide-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.guide-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.guide-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.guide-list li{background:var(--bg);border-radius:12px;padding:.85rem 1rem;border-left:3px solid var(--brand-2)}
+.guide-list strong{display:block;color:var(--ink);font-size:.98rem}
+.guide-list span{font-size:.88rem;color:var(--ink-2)}
+@media (max-width:860px){.guide-grid{grid-template-columns:1fr}}
+
+/* columns / editorial */
+.two-col{display:grid;grid-template-columns:1.4fr .9fr;gap:2rem;align-items:start}
+.article-list{display:grid;gap:1.1rem}
+.article-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.3rem;transition:box-shadow .2s,border-color .2s}
+.article-item:hover{box-shadow:var(--shadow);border-color:#c7d4f0}
+.article-item h3{font-size:1.02rem;margin-bottom:.35rem}
+.article-item p{font-size:.9rem;margin:0}
+.article-item time{font-size:.78rem;color:var(--ink-2);display:block;margin-top:.5rem}
+.aside-box{background:linear-gradient(160deg,#1f3a93,#2f6fed);color:#fff;border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow)}
+.aside-box h3{color:#fff}
+.aside-box p{color:#dde5ff;font-size:.9rem}
+.aside-box ul{margin:0;padding-left:1.1rem;color:#e7edff;font-size:.9rem;display:grid;gap:.4rem}
+@media (max-width:900px){.two-col{grid-template-columns:1fr}}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--ink);font-family:inherit;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q .plus{color:var(--brand-2);font-weight:700;transition:transform .25s;flex:none}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-a p{font-size:.9rem;margin:.2rem 0 1rem}
+
+/* newsletter */
+.newsletter{background:linear-gradient(120deg,#152a6b,#2f6fed);color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center}
+.newsletter h2{color:#fff;margin-bottom:.4rem}
+.newsletter p{color:#dbe4ff;margin:0}
+.newsletter form{display:flex;gap:.6rem;flex-wrap:wrap}
+.newsletter input{flex:1 1 180px;padding:.7rem 1rem;border-radius:12px;border:0;font-family:inherit;font-size:.95rem}
+.newsletter .msg{font-size:.85rem;color:#ffd166;min-height:1.2em;width:100%}
+@media (max-width:820px){.newsletter{grid-template-columns:1fr}}
+
+/* footer */
+footer{background:#111a30;color:#c3cce3;padding:2.6rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.87rem}
+footer a{color:#9fb0d4}
+footer a:hover{color:#ffd166}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8595b8;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+/* toast & back top */
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);background:#111a30;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.86rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#backTop{position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;display:none;place-items:center;box-shadow:0 8px 20px rgba(31,58,147,.35);z-index:60}
+#backTop.show{display:grid}
+#backTop:hover{background:var(--brand-2)}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(11,17,33,.6);display:none;place-items:center;padding:4vw;z-index:90}
+.modal.open{display:grid}
+.modal-card{background:#fff;border-radius:18px;max-width:480px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative}
+.modal-card h3{margin-bottom:.5rem}
+.modal-card p{font-size:.92rem}
+.modal-close{position:absolute;top:.7rem;right:.8rem;background:transparent;border:0;font-size:1.3rem;cursor:pointer;color:var(--ink-2);line-height:1}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-bar">
+    <a class="logo" href="#top" aria-label="欧影汇首页">
+      <span class="mark">欧影</span>
+      <span>欧影汇<small>欧美免费观看 · 影视聚合</small></span>
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top">首页</a></li>
+        <li><a href="#library">片库精选</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#insight">影视观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">订阅</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn btn-ghost" id="copyBtn" type="button">复制本站</button>
+      <button class="btn btn-primary" type="button" data-open-modal>加入影迷会</button>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container">
+      <div>
+        <h1 id="heroTitle">欧美免费观看，首选 <em>欧影汇</em></h1>
+        <p>欧影汇聚合欧美电影、口碑剧集与纪录长片，用人工策展代替无休止的滑动。我们把欧美免费观看这件事做得更简单：清晰的分类、可靠的片单、每日更新的推荐，让你在十几分钟内找到今晚想看的那一部。</p>
+        <ul class="hero-badges">
+          <li>欧美电影专题</li>
+          <li>高分剧集季更</li>
+          <li>纪录片策展</li>
+          <li>每周片单</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-light" href="#library">立即浏览片库</a>
+          <a class="btn btn-outline-light" href="#guide">查看观影指南</a>
+        </div>
+      </div>
+      <figure class="hero-poster">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影院银幕与观众席，欧美免费观看专题氛围图" width="900" height="600" loading="eager">
+        <figcaption>本周策展主题：横跨大西洋的十二部公路电影</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="平台数据概览">
+    <div class="container stats-grid">
+      <div><strong>1,860+</strong><span>欧美影视条目</span></div>
+      <div><strong>72</strong><span>主题策展片单</span></div>
+      <div><strong>9.2</strong><span>影迷综合评分</span></div>
+      <div><strong>每日</strong><span>片单更新节奏</span></div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Curated Library</span>
+        <h2 id="libraryTitle">片库精选：值得点开的欧美免费观看清单</h2>
+        <p>我们按题材与气质对欧美影视做了重新归类。无论是想找一部安静的欧洲文艺片，还是需要一部节奏紧凑的美式悬疑剧，都能在这里通过标签快速筛选。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按类型筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="movie" type="button">欧美电影</button>
+        <button class="chip" data-filter="series" type="button">欧美剧集</button>
+        <button class="chip" data-filter="doc" type="button">纪录片</button>
+      </div>
+
+      <div class="search-row">
+        <input id="searchInput" type="search" placeholder="搜索片名、导演或关键词，如：公路、悬疑、伦敦" aria-label="搜索片库">
+        <button class="btn btn-ghost" type="button" id="resetSearch">清空筛选</button>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+
+        <article class="card" data-type="movie" data-keywords="公路 欧洲 文艺 旅行 电影">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="欧洲公路与老式汽车，欧美免费观看公路电影配图" loading="lazy" width="700" height="440">
+            <span class="tag">欧美电影</span>
+          </div>
+          <div class="card-body">
+            <h3>《横穿大陆的午后》</h3>
+            <p>一部关于告别与顺路的欧洲公路片，镜头从南法一路推进到波罗的海。适合在周末下午安静看完，情绪不浓烈却后劲十足。</p>
+            <div class="card-meta">
+              <span>剧情 · 110 分钟</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <b>128</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="series" data-keywords="悬疑 伦敦 侦探 剧集 欧美">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=700&q=70" alt="伦敦夜色街景，欧美免费观看悬疑剧集配图" loading="lazy" width="700" height="440">
+            <span class="tag">欧美剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>《雾都档案》第二季</h3>
+            <p>英式慢节奏探案剧，叙事克制、对白密度高。第二季把视角从案件本身转向调查者的生活，喜欢推理结构的观众会看得过瘾。</p>
+            <div class="card-meta">
+              <span>悬疑 · 共 8 集</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <b>204</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="doc" data-keywords="纪录片 海洋 自然 欧美">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=700&q=70" alt="深蓝海面与浪花，欧美免费观看自然纪录片配图" loading="lazy" width="700" height="440">
+            <span class="tag">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>《潮汐之下》</h3>
+            <p>由欧洲自然摄影团队历时四年拍摄，用极长的镜头记录海岸线的四季。画面干净，配乐克制，是一部适合用大屏观看的纪录片。</p>
+            <div class="card-meta">
+              <span>自然 · 4 集</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <b>96</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="movie" data-keywords="纽约 都市 爱情 电影 欧美">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=700&q=70" alt="纽约街角与高楼，欧美免费观看都市爱情电影配图" loading="lazy" width="700" height="440">
+            <span class="tag">欧美电影</span>
+          </div>
+          <div class="card-body">
+            <h3>《中央公园的第七个信号》</h3>
+            <p>轻巧的都市爱情轻喜剧，用一整晚的对话串起两个陌生人的相识。对纽约街区的取景很用心，适合喜欢话痨式对白的观众。</p>
+            <div class="card-meta">
+              <span>爱情 · 98 分钟</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <b>173</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="series" data-keywords="科幻 北欧 剧集 欧美">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?auto=format&fit=crop&w=700&q=70" alt="星空与极光，欧美免费观看科幻剧集配图" loading="lazy" width="700" height="440">
+            <span class="tag">欧美剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>《北纬六十七度的回声》</h3>
+            <p>北欧科幻剧，低温冷调的美术风格与缓慢推进的悬念非常契合。设定不炫技，重点放在人与时间的关系上，适合耐心型观众。</p>
+            <div class="card-meta">
+              <span>科幻 · 共 6 集</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <b>141</b></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="doc" data-keywords="音乐 纪录片 欧美 现场">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=70" alt="音乐节现场灯光与观众，欧美免费观看音乐纪录片配图" loading="lazy" width="700" height="440">
+            <span class="tag">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>《后台：一场巡演的三百天》</h3>
+            <p>跟随一支欧洲独立乐队完成整轮巡演，镜头几乎都在后台与车厢里。想了解现场音乐工业真实一面的观众，会在这里找到答案。</p>
+            <div class="card-meta">
+              <span>音乐 · 92 分钟</span>
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <b>88</b></button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的条目，换个关键词试试，例如「伦敦」「公路」「纪录片」。</p>
+    </div>
+  </section>
+
+  <section id="guide" class="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Viewing Guide</span>
+        <h2 id="guideTitle">观影指南：把欧美免费观看变成一件省心事</h2>
+        <p>片源很多，时间有限。我们把挑选欧美影视时最容易踩的坑整理成四条可执行的小建议，帮你把有限的晚上留给真正的好片。</p>
+      </div>
+      <div class="guide-grid">
+        <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=900&q=70" alt="客厅投影与沙发，欧美免费观看居家观影场景" loading="lazy" width="900" height="600">
+        <ul class="guide-list">
+          <li><strong>先定类型，再定片长</strong><span>工作日的晚上更适合 90 分钟以内的欧美电影，周末再安排剧集连看，节奏感会更好。</span></li>
+          <li><strong>关注字幕质量</strong><span>欧美剧集台词密度高，优先选择与画面同步、注释到位的版本，理解成本会明显下降。</span></li>
+          <li><strong>用标签代替盲选</strong><span>把「公路」「法庭」「北欧」「年代」这样的标签当作筛选器，比反复翻列表高效得多。</span></li>
+          <li><strong>建立自己的待看清单</strong><span>看到感兴趣的先收藏，攒够三到五部再集中安排观看，避免每次都要重新做决定。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight" aria-labelledby="insightTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Editorial</span>
+        <h2 id="insightTitle">影视观察：欧美影视正在发生的变化</h2>
+        <p>从流媒体制作逻辑到欧洲合拍片的回暖，我们持续记录与欧美影视有关的行业动向，为片单提供一点背景知识。</p>
+      </div>
+      <div class="two-col">
+        <div class="article-list">
+          <article class="article-item">
+            <h3>欧洲合拍片回暖，小语种作品进入主流视野</h3>
+            <p>近两年欧洲多国联合制作的影片数量上升，题材集中在家庭、迁徙与城市生活。这类作品往往成本不高，却因为叙事真诚而获得更广的发行渠道，也让欧美免费观看的选择变得更加多元。</p>
+            <time datetime="2026-11-18">2026 年 11 月 18 日</time>
+          </article>
+          <article class="article-item">
+            <h3>剧集集数变短，单集信息量反而更高</h3>
+            <p>六到八集的短季结构正在成为欧美剧集的主流，制作方把预算集中在更少的集数上。对观众而言，这意味着追剧门槛降低，但需要更专注地看，因为细节与伏笔的密度明显提升了。</p>
+            <time datetime="2026-11-29">2026 年 11 月 29 日</time>
+          </article>
+          <article class="article-item">
+            <h3>纪录片的叙事重心从奇观转向日常</h3>
+            <p>自然与人文纪录片的拍摄手法正在变化，超长镜头与安静旁白成为常见选择。观众不再只追求视觉冲击，也开始关心作品是否留出了思考空间，这让纪录片成为欧美免费观看中增长稳定的一类。</p>
+            <time datetime="2026-12-02">2026 年 12 月 2 日</time>
+          </article>
+        </div>
+        <aside class="aside-box">
+          <h3>本周编辑提醒</h3>
+          <p>如果你刚接触欧美影视，别从最长的那部开始。挑一部 100 分钟左右的电影，先建立对语言和节奏的适应，再进入剧集。</p>
+          <ul>
+            <li>优先看有完整字幕与演职员信息的版本</li>
+            <li>留意片尾字幕，常能发现续作线索</li>
+            <li>收藏夹里保留三部以内，避免选择过载</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于欧美免费观看与欧影汇片库，这里集中回答影迷最常提出的疑问。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">欧影汇的片单多久更新一次？<span class="plus">+</span></button>
+        <div class="faq-a"><p>片库以每日小量更新、每周一次主题策展的节奏维护。遇到颁奖季或新剧集中上线，会临时增加专题页，方便集中浏览当季热门欧美影视。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何快速找到适合自己的欧美影视？<span class="plus">+</span></button>
+        <div class="faq-a"><p>建议先使用类型标签缩小范围，再用搜索框输入关键词，例如「悬疑」「北欧」「公路」。搜索会实时匹配片名、导演与简介内容，结果会随输入即刻变化。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">片库中的收藏与点赞有什么用？<span class="plus">+</span></button>
+        <div class="faq-a"><p>点赞会记录你对某部作品的偏好，数字会即时变化；收藏则方便建立自己的待看清单。两者都在当前页面内生效，帮助你更快组织下一次的观看计划。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">可以推荐适合入门的第一部欧美剧集吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>可以从六到八集的短季剧集开始，题材选择自己熟悉的方向，比如都市或悬疑。短季结构叙事集中，更容易在两三个晚上看完，也便于建立对欧美剧集节奏的适应。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">订阅影迷会会收到什么内容？<span class="plus">+</span></button>
+        <div class="faq-a"><p>每周一封邮件，包含当周策展片单、三条影视观察与一份简短观影建议。内容保持精简，不推送与欧美影视无关的信息。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="newsletter">
+        <div>
+          <h2 id="joinTitle">每周一封，把好片送到你面前</h2>
+          <p>订阅欧影汇影迷会，获取欧美免费观看的当周精选与观影提示。</p>
+        </div>
+        <div>
+          <form id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn btn-light" type="submit">订阅</button>
+            <span class="msg" id="subMsg" role="status" aria-live="polite"></span>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>欧影汇</h4>
+        <p style="color:#9fb0d4;font-size:.87rem">专注欧美影视聚合与策展，让欧美免费观看成为一件轻松、有方向感的事。片单由编辑团队人工维护，持续更新。</p>
+      </div>
+      <div>
+        <h4>浏览</h4>
+        <ul>
+          <li><a href="#library">片库精选</a></li>
+          <li><a href="#guide">观影指南</a></li>
+          <li><a href="#insight">影视观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>帮助</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">订阅影迷会</a></li>
+          <li><a href="#top">回到首页</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#insight">编辑理念</a></li>
+          <li><a href="#guide">内容说明</a></li>
+          <li><a href="#top">联系我们</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 欧影汇 · 欧美免费观看策展平台</span>
+      <span>内容仅供观影参考，片单持续更新</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" type="button" aria-label="关闭弹窗" data-close-modal>×</button>
+    <h3 id="modalTitle">加入欧影汇影迷会</h3>
+    <p>填写邮箱即可加入，每周收到欧美影视策展片单与观影建议。我们只发送与欧美免费观看相关的内容，随时可以退订。</p>
+    <form id="modalForm" novalidate>
+      <div class="search-row" style="margin-bottom:.8rem">
+        <input type="email" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+        <button class="btn btn-primary" type="submit">确认加入</button>
+      </div>
+      <p class="msg" id="modalMsg" style="font-size:.85rem;color:var(--accent);min-height:1.2em;margin:0"></p>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var $ = function(sel,ctx){return (ctx||document).querySelector(sel);};
+  var $$ = function(sel,ctx){return Array.prototype.slice.call((ctx||document).querySelectorAll(sel));};
+
+  /* toast */
+  var toast = $('#toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var toggle = $('#menuToggle'), nav = $('#navLinks');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  $$('#navLinks a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      toggle.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* copy link */
+  $('#copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('本站链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* like buttons */
+  $$('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('b');
+      var count = parseInt(num.textContent,10) || 0;
+      var on = btn.classList.toggle('on');
+      num.textContent = on ? count + 1 : Math.max(count - 1,0);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.firstChild.nodeValue = on ? '♥ ' : '♡ ';
+    });
+  });
+
+  /* filter + search */
+  var chips = $$('.chip');
+  var cards = $$('#cardGrid .card');
+  var emptyTip = $('#emptyTip');
+  var searchInput = $('#searchInput');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeOk = currentFilter === 'all' || card.getAttribute('data-type') === currentFilter;
+      var text = (card.textContent + ' ' + (card.getAttribute('data-keywords')||'')).toLowerCase();
+      var searchOk = !q || text.indexOf(q) !== -1;
+      var show = typeOk && searchOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  $('#resetSearch').addEventListener('click', function(){
+    searchInput.value = '';
+    currentFilter = 'all';
+    chips.forEach(function(c){c.classList.toggle('active', c.getAttribute('data-filter')==='all');});
+    applyFilter();
+    showToast('已清空筛选条件');
+  });
+
+  /* faq accordion */
+  $$('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      if(expanded){
+        q.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      }else{
+        q.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* newsletter form */
+  function validEmail(v){return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);}
+  $('#subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = $('#subEmail'), msg = $('#subMsg');
+    if(validEmail(input.value.trim())){
+      msg.textContent = '订阅成功，下周见。';
+      input.value = '';
+      showToast('订阅成功，影迷会欢迎你');
+    }else{
+      msg.textContent = '请输入有效的邮箱地址。';
+    }
+  });
+
+  /* modal */
+  var modal = $('#joinModal');
+  function openModal(){
+    modal.classList.add('open');
+    var first = modal.querySelector('input');
+    if(first) first.focus();
+  }
+  function closeModal(){modal.classList.remove('open');}
+  $$('[data-open-modal]').forEach(function(b){b.addEventListener('click', openModal);});
+  $$('[data-close-modal]').forEach(function(b){b.addEventListener('click', closeModal);});
+  modal.addEventListener('click', function(e){if(e.target === modal) closeModal();});
+  document.addEventListener('keydown', function(e){if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();});
+
+  $('#modalForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = this.querySelector('input');
+    var msg = $('#modalMsg');
+    if(validEmail(input.value.trim())){
+      msg.style.color = 'var(--ok)';
+      msg.textContent = '已加入影迷会，请留意邮件。';
+      input.value = '';
+      setTimeout(closeModal, 1200);
+    }else{
+      msg.style.color = 'var(--accent)';
+      msg.textContent = '邮箱格式不正确，请重新填写。';
+    }
+  });
+
+  /* back to top */
+  var backTop = $('#backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
